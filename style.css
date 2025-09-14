@@ -1,0 +1,22 @@
+#top{
+    color: white;
+    font-size: 30px;
+    width:100%;
+    height:60px;
+    line-height: 60px;
+    background-color: black;
+    text-align: center;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+#result{
+    color:blue;
+    text-align: center;
+}
+.suri{
+    border-radius: 50%;
+}
